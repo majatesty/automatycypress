@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "es5",
+    "lib": ["es5", "dom"],
+    "types": ["cypress", "node"], // Ten wpis jest KLUCZOWY
+    "strict": true,
+    "esModuleInterop": true
+  },
+  "include": [
+    "cypress/**/*.ts" // Włączanie wszystkich plików .ts z folderu cypress
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}
